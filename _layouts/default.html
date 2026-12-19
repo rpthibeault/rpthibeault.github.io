@@ -1,48 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>{% if page.title %}{{ page.title }} \ {% endif %}{{ site.title }}</title>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>{{ page.title }} - rpthibeault's Blog</title>
+   <meta name="author" content="Raphael Pinsonneault-Thibeault" />
 
-	<link rel="icon" href="data:;base64,iVBORw0KGgo=">
-	<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+   <!-- homepage CSS -->
+   <link rel="stylesheet" href="/css/screen.css" type="text/css" media="screen, projection" />
+   <link rel="stylesheet" href="/css/syntax.css" type="text/css" media="screen, projection" />
+
 </head>
-
 <body>
-<header>
-	<div class="foo">
-		<a href="{{ '/' | relative_url }}" id="logo">~<span id="logo-full">rpthibeault</span></a>
-	</div>
-</header>
 
-<!-- The 3-Column Layout Wrapper -->
-<div class="global-grid">
-	<!-- LEFT SIDEBAR -->
-	<aside class="sidebar-left">
-		<div class="sidebar-inner">
-			{% if page.layout == 'post' %}
-			<nav id="toc"></nav>
-			{% endif %}
-		</div>
-	</aside>
+<div class="site">
+  <div class="title">
+    <h1><a href="{{ site.url }}">rpthibeault's Blog</a></h1>
+  </div>
 
-	<!-- MAIN CONTENT -->
-	<main class="main-column">
-	{{ content }}
-	</main>
+  <div class="about">
+    <h1>About Me</h1>
+		My name is Raphael Pinsonneault-Thibeault. I like building interesting things. My <a href="https://github.com/rpthibeault">GitHub</a>. I also compete in powerlifting.
+    <br/><br/>
+		I am a developer at Orbcomm where I make firmware for next-generation LTE-connected enterprise asset trackers with LoRa satellite backup and BLE sensors.<br/>
+		All opinions are my own.
 
-	<!-- RIGHT SIDEBAR -->
-	<aside class="sidebar-right">
-		<div class="sidebar-inner">
-			{% if page.layout == 'post' %}
-				{% if page.notes %}
-				<p>{{ page.notes }}</p>
-				{% endif %}
-			{% endif %}
-		</div>
-	</aside>
+		<!--- line breaks before footer --->
+    <br/><br/><br/>
+  </div>
 
+	<!--- blog post list --->
+  {{ content }}
+  
+  <div class="footer">
+    <div class="contact">
+      <p>
+        Raphael Pinsonneault-Thibeault<br/>
+        The opinions on this site are my own. They do not necessarily represent those of my employer.<br />
+        rpthibeault@gmail.com
+      </p>
+    </div>
+    <div class="license">
+      <!-- <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /> -->
+      This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
+    </div>
+  </div>
 </div>
+
 </body>
 </html>

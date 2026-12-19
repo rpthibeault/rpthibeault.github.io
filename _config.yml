@@ -1,6 +1,6 @@
 title: ~rpthibeault
 url: "https://rpthibeault.github.io"
-baseurl: "" # Keep empty for root domain
+baseurl: ""
 description: "Personal blog"
 permalink: /:title/
 markdown: kramdown

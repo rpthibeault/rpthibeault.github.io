@@ -3,6 +3,8 @@ layout: post
 title: "Reflections on the Linux Kernel Mentorship"
 date: 2025-12-07
 ---
+{{page.title}}
+================
 
 ## Introduction
 
@@ -45,9 +47,9 @@ I will not get into how to set up the tools or the developer environment; I leav
 **Note 2**: Be aware that KASAN bugs may be race conditions, so setting gdb breakpoints usually breaks the timing necessary for the bugs to happen.
 
 ## Workflow
-
 ***
 
+<p></p> <!-- for whitespace, <br> is too big -->
 ### Overview
 The generic overview of the workflow is as follows:
 1. Attempt to reproduce a bug with either a C or syz reproducer on your local setup (using qemu or a test system)
@@ -132,8 +134,8 @@ Then build the kernel with your fix. KMSAN (and KASAN) is a LLVM tool, so you mu
 make CC=clang LD=ld.lld -j8
 ```
 
+<p></p> <!-- for whitespace, <br> is too big -->
 ### Fixing the bug
-
 Let's look at the stack trace of the crash:
 ```crash
 BUG: KMSAN: uninit-value in hci_cmd_complete_evt+0xca3/0xe90 net/bluetooth/hci_event.c:4226
